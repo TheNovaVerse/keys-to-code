@@ -9,6 +9,8 @@
 
 ## 🇫🇷 Le projet
 
+Je suis TheNovaVerse, une développeuse en devenir qui explore l'univers infini du code, une ligne à la fois.
+
 J'ai démarré ce projet sans jamais avoir écrit une ligne de code. Le principe :
 
 1. **Je m'entraîne à taper** avec l'exercice en cours, jusqu'à atteindre l'objectif de vitesse et de précision.

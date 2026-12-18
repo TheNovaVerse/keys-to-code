@@ -11,7 +11,7 @@
 
 Je suis TheNovaVerse, une développeuse en devenir qui explore l'univers infini du code, une ligne à la fois.
 
-Ma curiosité pour la programmation est née en observant l'homme qui partage ma vie, plongé avec passion dans l'univers du code. J'ai eu envie, à mon tour, de comprendre cet univers, d'en découvrir les possibilités et de créer quelque chose par moi-même.
+Ma curiosité pour la programmation est née en observant l'homme qui partage ma vie, plongé avec passion dans l'univers du code. J'ai eu envie, à mon tour, d'en comprendre les mécanismes, d'explorer ses possibilités infinies et de donner vie à mes propres idées.
 
 J'ai démarré ce projet sans jamais avoir écrit une ligne de code. Le principe :
 
